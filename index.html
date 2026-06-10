@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>张遇之 | Physics Notes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="brand" href="#top">Zhang Yuzhi</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#notes">Notes</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <p class="eyebrow">Physics · Notes · Research</p>
+        <h1>一个面向物理学习与科研记录的极简个人网站。</h1>
+        <p class="hero-text">
+          我关注物理学基础理论、精密测量与控制仿真，希望把课程笔记、科研思考和项目记录整理成可长期维护的知识档案。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#notes">阅读笔记</a>
+          <a class="button" href="#about">了解我</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container grid-2">
+        <div>
+          <p class="section-label">About Me</p>
+          <h2>关于我</h2>
+        </div>
+        <div class="content-card">
+          <p>
+            我目前就读于华中科技大学，具有物理学与工程实践交叉背景。学习过程中，我长期整理电磁学、量子力学、热力学与数学物理方法等课程笔记，同时关注主动隔振、冷原子重力仪、反馈控制与 MATLAB/Simulink 仿真等研究方向。
+          </p>
+          <p>
+            这个网站用于保存我的学术笔记、项目复盘和科研阅读记录。整体设计采用低干扰、强可读的极简风格，方便长期阅读与持续更新。
+          </p>
+        </div>
+      </section>
+
+      <section id="research" class="section container">
+        <p class="section-label">Research Focus</p>
+        <h2>研究兴趣</h2>
+        <div class="research-list">
+          <article>
+            <h3>精密测量与量子传感</h3>
+            <p>关注冷原子重力仪、环境振动噪声抑制与高稳定性测量平台。</p>
+          </article>
+          <article>
+            <h3>主动反馈隔振</h3>
+            <p>整理控制回路设计、开闭环 Bode 图、相位裕度与抑制效率分析。</p>
+          </article>
+          <article>
+            <h3>物理基础课程笔记</h3>
+            <p>系统归档电磁学、量子力学、热学、数学物理方程等学习材料。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="notes" class="section container">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Portfolio / Notes</p>
+            <h2>物理笔记索引</h2>
+          </div>
+          <p class="muted">选择分类后查看对应笔记条目，点击卡片可阅读摘要。</p>
+        </div>
+
+        <div class="filters" aria-label="note filters">
+          <button class="filter active" data-category="all">全部</button>
+          <button class="filter" data-category="quantum">量子力学</button>
+          <button class="filter" data-category="thermo">热力学</button>
+          <button class="filter" data-category="em">电磁学</button>
+          <button class="filter" data-category="control">控制仿真</button>
+        </div>
+
+        <div class="notes-layout">
+          <div id="noteGrid" class="note-grid"></div>
+          <aside id="reader" class="reader">
+            <p class="reader-label">Reader</p>
+            <h3>选择一篇笔记</h3>
+            <p>点击左侧卡片后，这里会显示笔记摘要与后续扩展方向。</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer container">
+      <span>© <span id="year"></span> Zhang Yuzhi</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
